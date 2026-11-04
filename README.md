@@ -1,4 +1,4 @@
-# 9Captcha Browser Extension
+# 9Captcha Browser Extension – Automated CAPTCHA Solver
 
 This is the official browser extension for 9Captcha, available for both Google Chrome and Mozilla Firefox. It automatically detects and solves Popular Captcha challenges in the background using your 9Captcha API key.
 
