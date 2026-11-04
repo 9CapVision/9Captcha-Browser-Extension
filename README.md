@@ -6,14 +6,14 @@ This is the official browser extension for 9Captcha, available for both Google C
 
 ### For Google Chrome And Brave
 
-1. Download this repository or the release ZIP and extract it to a folder.
+1. Download this repository or the [release](https://github.com/9CapVision/9Captcha-Browser-Extension/releases/latest) ZIP and extract it to a folder.
 2. Open Chrome and navigate to `chrome://extensions/`.
 3. Turn on **Developer mode** in the top right corner.
 4. Click **Load unpacked** and select the folder you just extracted (make sure it's the Chrome extension folder).
 
 ### For Mozilla Firefox
 
-1. Download this repository or the release ZIP and extract it to a folder.
+1. Download this repository or the [release](https://github.com/9CapVision/9Captcha-Browser-Extension/releases/latest) ZIP and extract it to a folder.
 2. Open Firefox and navigate to `about:debugging#/runtime/this-firefox`.
 3. Click on the **Load Temporary Add-on...** button.
 4. Navigate to the extracted folder, open the `Firefox` directory, and select the `manifest.json` file.
