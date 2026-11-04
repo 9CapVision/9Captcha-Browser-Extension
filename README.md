@@ -16,7 +16,7 @@ This is the official browser extension for 9Captcha, available for both Google C
 1. Download this repository or the release ZIP and extract it to a folder.
 2. Open Firefox and navigate to `about:debugging#/runtime/this-firefox`.
 3. Click on the **Load Temporary Add-on...** button.
-4. Navigate to the extracted folder, open the `extensionFirefox` directory, and select the `manifest.json` file.
+4. Navigate to the extracted folder, open the `Firefox` directory, and select the `manifest.json` file.
 
 *(Note: Temporary add-ons in Firefox are removed when you close the browser. For a permanent installation, the extension must be signed or you must use Firefox Developer Edition with `xpinstall.signatures.required` set to false.)*
 
